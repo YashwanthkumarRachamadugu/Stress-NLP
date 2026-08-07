@@ -1,0 +1,5 @@
+{
+    "train_count": 2270,
+    "test_count": 568,
+    "vocab_size": 10841
+}
